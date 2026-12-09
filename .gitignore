@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+data/
+artifacts/*.pt
+artifacts/training_report.json
+artifacts/dev_scores.csv
+.codex-finalizer/
+mobile/.claude/
+mobile/expo-qr.png
+.env
