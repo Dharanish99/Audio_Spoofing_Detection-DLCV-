@@ -1,0 +1,81 @@
+{
+  "dataset": "MLAAD-tiny",
+  "dataset_revision": "9143e5ea709575ebab6bec52840a1043aada7bb1",
+  "license_note": "Academic/non-commercial use only; preserve included attributions and licenses.",
+  "language_train_dev": "English",
+  "language_test": "German",
+  "device": "cuda",
+  "seed": 31415,
+  "train_items": 1272,
+  "dev_items": 320,
+  "test_items": 600,
+  "normalization_train_items": 512,
+  "best_dev_eer": 0.0,
+  "best_dev_loss": 0.003811597885421255,
+  "best_epoch": 5,
+  "dev_threshold_bonafide": 0.9999911785125732,
+  "dev_far": 0.0,
+  "dev_frr": 0.0,
+  "review_low": 0.021846452727913857,
+  "review_high": 0.9999978542327881,
+  "german_test_eer": 0.08333333333333333,
+  "german_test_far_frr_at_dev_threshold": {
+    "far_spoof_accepted": 0.0,
+    "frr_bonafide_rejected": 0.24333333333333335,
+    "accuracy_at_dev_threshold": 0.8783333333333333
+  },
+  "epochs": 7,
+  "elapsed_seconds": 159.7,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5678375622011581,
+      "dev_loss": 0.18116875524046244,
+      "dev_eer": 0.006250244150162116
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.20597437751602451,
+      "dev_loss": 1.9661461460544378,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.14001346664186917,
+      "dev_loss": 0.010403069943398199,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.14363378756855316,
+      "dev_loss": 1.845163326399849,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.09392120959764381,
+      "dev_loss": 0.003811597885421255,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.10351655580200043,
+      "dev_loss": 0.2611223699415304,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.09205934958848751,
+      "dev_loss": 0.1082589211474543,
+      "dev_eer": 0.012500488300324231
+    }
+  ],
+  "limitations": [
+    "Educational subset, not ASVspoof 2019 benchmark training.",
+    "German test shift is not a substitute for the official ASVspoof evaluation partition.",
+    "Subset uses eight English TTS systems and three German test systems.",
+    "Three seeds are needed for a stable estimate; report seed-to-seed spread.",
+    "Sigmoid scores are not calibrated probabilities."
+  ],
+  "checkpoint_sha256": "6d6211634bb32a52603a6aa3817c038d4a10f14c4c58201a4d258138c1fabac8"
+}

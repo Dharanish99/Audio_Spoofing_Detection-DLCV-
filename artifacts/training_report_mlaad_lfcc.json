@@ -1,0 +1,38 @@
+{
+  "dataset": "MLAAD-tiny",
+  "dataset_revision": "9143e5ea709575ebab6bec52840a1043aada7bb1",
+  "model_mode": "lfcc",
+  "license_note": "Academic/non-commercial use only; preserve included attributions and licenses.",
+  "language_train_dev": "English",
+  "language_test": "German",
+  "device": "cuda",
+  "seed": 1337,
+  "train_items": 1272,
+  "dev_items": 320,
+  "test_items": 600,
+  "normalization_train_items": 512,
+  "best_dev_eer": 0.0,
+  "best_dev_loss": 0.00885587797273291,
+  "best_epoch": 8,
+  "dev_threshold_bonafide": 0.4886683523654938,
+  "dev_far": 0.0,
+  "dev_frr": 0.0,
+  "review_low": 0.02985016070306301,
+  "review_high": 0.9703931093215943,
+  "german_test_eer": 0.11666666666666667,
+  "german_test_far_frr_at_dev_threshold": {
+    "far_spoof_accepted": 0.02,
+    "frr_bonafide_rejected": 0.18666666666666668,
+    "accuracy_at_dev_threshold": 0.8966666666666666
+  },
+  "epochs": 13,
+  "elapsed_seconds": 318.9,
+  "limitations": [
+    "Educational subset, not ASVspoof 2019 benchmark training.",
+    "German test shift is not a substitute for the official ASVspoof evaluation partition.",
+    "Subset uses eight English TTS systems and three German test systems.",
+    "Three seeds were run; this small subset still does not establish broad robustness.",
+    "Sigmoid scores are not calibrated probabilities."
+  ],
+  "checkpoint_sha256": "bbf0bf482b76af8101d2d575b3a56751de910e8a0296cc66f780e16c6f63f3b4"
+}

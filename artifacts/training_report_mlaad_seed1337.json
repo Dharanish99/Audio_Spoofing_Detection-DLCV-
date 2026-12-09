@@ -1,0 +1,75 @@
+{
+  "dataset": "MLAAD-tiny",
+  "dataset_revision": "9143e5ea709575ebab6bec52840a1043aada7bb1",
+  "license_note": "Academic/non-commercial use only; preserve included attributions and licenses.",
+  "language_train_dev": "English",
+  "language_test": "German",
+  "device": "cuda",
+  "seed": 1337,
+  "train_items": 1272,
+  "dev_items": 320,
+  "test_items": 600,
+  "normalization_train_items": 512,
+  "best_dev_eer": 0.0,
+  "best_dev_loss": 9.87305269164709e-05,
+  "best_epoch": 5,
+  "dev_threshold_bonafide": 0.999805748462677,
+  "dev_far": 0.0,
+  "dev_frr": 0.0,
+  "review_low": 0.001291873399168253,
+  "review_high": 0.9999575853347779,
+  "german_test_eer": 0.09,
+  "german_test_far_frr_at_dev_threshold": {
+    "far_spoof_accepted": 0.0,
+    "frr_bonafide_rejected": 0.37333333333333335,
+    "accuracy_at_dev_threshold": 0.8133333333333334
+  },
+  "epochs": 6,
+  "elapsed_seconds": 135.3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5257320575556665,
+      "dev_loss": 0.5970107776250828,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2568518932697908,
+      "dev_loss": 1.2841563909227245,
+      "dev_eer": 0.043751709051134804
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.16443146355801597,
+      "dev_loss": 0.3163068856084068,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.12074657548043244,
+      "dev_loss": 0.019699070705461997,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.09307630527500976,
+      "dev_loss": 9.87305269164709e-05,
+      "dev_eer": 0.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.08735300659395333,
+      "dev_loss": 0.00022827218519220574,
+      "dev_eer": 0.0
+    }
+  ],
+  "limitations": [
+    "Educational subset, not ASVspoof 2019 benchmark training.",
+    "German test shift is not a substitute for the official ASVspoof evaluation partition.",
+    "Subset uses eight English TTS systems and three German test systems.",
+    "Single seed; the brief's three-seed matched baseline study remains outstanding.",
+    "Sigmoid scores are not calibrated probabilities."
+  ],
+  "checkpoint_sha256": "383b13acafe300228393f634ee5cb9a385ac6f4b86aca28b834442245c38d868"
+}

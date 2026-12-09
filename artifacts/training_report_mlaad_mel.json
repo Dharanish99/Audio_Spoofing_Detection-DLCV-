@@ -1,0 +1,70 @@
+{
+  "dataset": "MLAAD-tiny",
+  "dataset_revision": "9143e5ea709575ebab6bec52840a1043aada7bb1",
+  "model_mode": "mel",
+  "selection_rule": "lowest development EER, then lowest development loss; test labels never select a checkpoint",
+  "selected_seed_for_application": 31415,
+  "runs": [
+    {
+      "seed": 1337,
+      "best_epoch": 7,
+      "best_dev_eer": 0.0,
+      "best_dev_loss": 0.02726998939006417,
+      "dev_threshold_bonafide": 0.6321008205413818,
+      "dev_far": 0.0,
+      "dev_frr": 0.0,
+      "german_test_eer": 0.07333333333333333,
+      "german_test_far_frr_at_dev_threshold": {
+        "far_spoof_accepted": 0.06666666666666667,
+        "frr_bonafide_rejected": 0.08666666666666667,
+        "accuracy_at_dev_threshold": 0.9233333333333333
+      },
+      "elapsed_seconds": 147.8,
+      "epochs": 8,
+      "checkpoint_sha256": "8f9574a96e01677c4c4afc348b07df3d4ad88e59a87a1117951086982e58d48d"
+    },
+    {
+      "seed": 2025,
+      "best_epoch": 7,
+      "best_dev_eer": 0.0,
+      "best_dev_loss": 0.011332280833997814,
+      "dev_threshold_bonafide": 0.971543550491333,
+      "dev_far": 0.0,
+      "dev_frr": 0.0,
+      "german_test_eer": 0.06,
+      "german_test_far_frr_at_dev_threshold": {
+        "far_spoof_accepted": 0.0,
+        "frr_bonafide_rejected": 0.22666666666666666,
+        "accuracy_at_dev_threshold": 0.8866666666666667
+      },
+      "elapsed_seconds": 233.7,
+      "epochs": 9,
+      "checkpoint_sha256": "fcff9cd3b36a99ff48050067047102a513812d29bbec671bf30e293d5b2f68c8"
+    },
+    {
+      "seed": 31415,
+      "best_epoch": 13,
+      "best_dev_eer": 0.0,
+      "best_dev_loss": 0.008310822300565499,
+      "dev_threshold_bonafide": 0.6945044994354248,
+      "dev_far": 0.0,
+      "dev_frr": 0.0,
+      "german_test_eer": 0.06,
+      "german_test_far_frr_at_dev_threshold": {
+        "far_spoof_accepted": 0.0,
+        "frr_bonafide_rejected": 0.18333333333333332,
+        "accuracy_at_dev_threshold": 0.9083333333333333
+      },
+      "elapsed_seconds": 9078.5,
+      "epochs": 14,
+      "checkpoint_sha256": "65eba8d7f11632ee7f2af184338d024964da591997243c3f58b756b1d64f9765"
+    }
+  ],
+  "limitations": [
+    "Educational subset, not ASVspoof 2019 benchmark training.",
+    "German test shift is not a substitute for the official ASVspoof evaluation partition.",
+    "Subset uses eight English TTS systems and three German test systems.",
+    "Three seeds were run; this small subset still does not establish broad robustness.",
+    "Sigmoid scores are not calibrated probabilities."
+  ]
+}
