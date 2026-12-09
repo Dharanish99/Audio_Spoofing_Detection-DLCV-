@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <title>Vocalis — Audio Spoof Screening</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Vocalis home"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span>vocalis<span class="brand-dot">.</span></span></a>
+    <div class="top-meta"><span class="local-dot"></span> LOCAL ANALYSIS <span class="meta-sep">/</span> <span id="device-label">CONNECTING</span></div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow"><span class="eyebrow-line"></span> AUDIO INTEGRITY WORKSPACE <span class="eyebrow-index">01 — 04</span></div>
+      <h1>Listen beyond<br>the <em>surface.</em></h1>
+      <p class="intro-copy">A local acoustic screening tool for speech recordings. We compared log-Mel and LFCC CNNs; this prototype currently uses the simpler log-Mel model because fusion did not improve the held-out results in our small study.</p>
+      <div class="scope-tags"><span>LOG-MEL SPECTRUM</span><span>LFCC DYNAMICS</span><span>ON-DEVICE CNN</span></div>
+    </section>
+
+    <section class="workspace" aria-label="Audio screening workspace">
+      <div class="workspace-head"><div><div class="section-kicker">01 / INPUT</div><h2>Analyze a recording</h2></div><span class="offline-pill"><span></span> AUDIO STAYS LOCAL</span></div>
+      <div class="status-banner" id="model-status" role="status"><span class="status-icon">!</span><span><strong>Checking model</strong><small>Looking for a trained checkpoint on this device.</small></span><span class="status-arrow">↗</span></div>
+
+      <form id="upload-form">
+        <label id="dropzone" class="dropzone" for="audio-file" aria-label="Choose a WAV or FLAC file">
+          <input type="file" id="audio-file" accept=".wav,.flac,audio/wav,audio/flac" hidden>
+          <span class="upload-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4.5 15.5v3a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-3"/></svg></span>
+          <span class="drop-copy"><strong id="file-title">Drop an audio file here</strong><small id="file-subtitle">or <span>browse files</span> from your device</small></span>
+          <span class="file-types">WAV / FLAC <b>·</b> UP TO 80 MB</span>
+        </label>
+        <div class="selected-file" id="selected-file" hidden><span class="file-wave">∿</span><span class="selected-name" id="selected-name"></span><span class="selected-size" id="selected-size"></span><button type="button" id="remove-file" aria-label="Remove selected file">×</button></div>
+        <div class="form-foot"><p><span class="lock-icon">◈</span> Processed in memory. Uploads are not retained.</p><button id="analyze-button" class="analyze-button" type="submit" disabled><span>Analyze audio</span><span class="button-arrow">↗</span></button></div>
+      </form>
+
+      <section id="result" class="result" aria-live="polite" hidden></section>
+    </section>
+
+    <section class="method-row"><div class="method-heading"><div class="section-kicker">02 / METHOD</div><h2>One signal.<br><span>Two perspectives.</span></h2></div><div class="method-card"><div class="method-num">A</div><div><h3>Log-Mel</h3><p>80 perceptual frequency bands capture the broad spectral texture of speech.</p></div><div class="mini-spectrum mel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="method-card"><div class="method-num">B</div><div><h3>LFCC + dynamics</h3><p>Linear-frequency detail and temporal change provide a complementary view.</p></div><div class="mini-spectrum lfcc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></section>
+
+    <section class="limits"><span class="limits-symbol">i</span><div><strong>A screening signal, not a verdict.</strong><p>Outputs reflect patterns learned from a finite set of training conditions. They cannot verify who is speaking, how a recording was made, or whether a speaker consented. Uncertain and low-quality recordings should receive human review.</p></div><a href="https://www.asvspoof.org/database" target="_blank" rel="noreferrer">DATASET ACCESS <span>↗</span></a></section>
+  </main>
+
+  <footer><span>VOCALIS <span class="brand-dot">·</span> LOCAL AUDIO SCREENING</span><span>RESEARCH PROTOTYPE <b>01.0</b></span></footer>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
